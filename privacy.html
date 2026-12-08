@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — MaxiClipper</title>
+<link rel="icon" href="assets/icon-256.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/icon-256.png" alt="">MaxiClipper</a>
+    <nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+  </div>
+</header>
+
+<main class="doc">
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: December 8, 2026</p>
+
+  <p>This Privacy Policy explains what information the MaxiClipper desktop application ("MaxiClipper", "the app", "we") handles,
+    why, and what choices you have. MaxiClipper is a Windows application that runs on your own computer and turns stream
+    recordings into short vertical video clips.</p>
+
+  <h2>1. The short version</h2>
+  <ul>
+    <li>Your videos are processed <b>on your own computer</b>. We do not run a server that receives your videos, clips or personal data.</li>
+    <li>MaxiClipper connects to TikTok and Twitch <b>only through their official APIs</b> and only for the features described below.</li>
+    <li>We do not sell, rent or share your information, and the app contains no advertising trackers or analytics.</li>
+  </ul>
+
+  <h2>2. Information processed on your computer</h2>
+  <p>To find moments and create clips, MaxiClipper reads the stream recordings or Twitch broadcasts you add, extracts their audio,
+    recognises speech for subtitles and stores the results (clip lists, subtitles, rendered clips, settings) in a folder on your PC.
+    This data stays on your computer. You can delete it at any time by removing a stream in the app or deleting its folder.</p>
+
+  <h2>3. TikTok</h2>
+  <p>If you choose to connect a TikTok account, MaxiClipper uses TikTok Login Kit and the TikTok Content Posting API.</p>
+  <table>
+    <tr><th>What</th><th>Why</th><th>Where it is kept</th></tr>
+    <tr><td>Basic profile: open ID and display name (scope <code>user.info.basic</code>)</td>
+        <td>To show you which TikTok account is connected</td><td>On your PC only</td></tr>
+    <tr><td>Access token and refresh token</td>
+        <td>To send the clips you choose to your account</td><td>On your PC only, in the app's data folder</td></tr>
+    <tr><td>The video file of a clip you send (scope <code>video.upload</code>)</td>
+        <td>Uploaded directly from your PC to TikTok as a draft in your TikTok inbox, only when you click <i>Send to TikTok drafts</i></td>
+        <td>Sent to TikTok; MaxiClipper keeps only the upload status</td></tr>
+  </table>
+  <p>MaxiClipper does not receive your TikTok password, does not read your videos, followers, messages or other account data, and
+    never publishes anything on your behalf: you finish and publish each post in the TikTok app.</p>
+  <p><b>Disconnecting:</b> click <i>TikTok → Log out of TikTok</i> in the app. This deletes the tokens from your computer and asks TikTok to
+    revoke them. You can also remove MaxiClipper from the apps connected to your account in TikTok's settings.
+    TikTok's own handling of your data is described in the <a href="https://www.tiktok.com/legal/privacy-policy">TikTok Privacy Policy</a>.</p>
+
+  <h2>4. Twitch</h2>
+  <p>When you add a Twitch broadcast, MaxiClipper downloads its audio, the video sections you turn into clips and, if you enable it,
+    the public chat replay of that broadcast. If you enable viewers' Twitch clips, the app requests the public list of clips of that
+    broadcast (time in the video, view count, title, clip author's display name) from the official Twitch API. This is public
+    information about the broadcast and is stored only on your PC. MaxiClipper does not sign in to your Twitch account.</p>
+
+  <h2>5. Third-party services</h2>
+  <p>When you use the features above, your computer communicates directly with TikTok and Twitch, whose own privacy policies apply.
+    On first use the app may download the speech recognition model from a public model repository; no personal data is sent with that download.</p>
+
+  <h2>6. Children</h2>
+  <p>MaxiClipper is not intended for children under 13 (or the minimum age required in your country to use TikTok and Twitch).</p>
+
+  <h2>7. Security</h2>
+  <p>Tokens and settings are stored in your user data folder on your PC. Keep your computer and Windows account protected, since anyone with
+    access to them could use a connected account. You can disconnect TikTok at any time as described above.</p>
+
+  <h2>8. Changes</h2>
+  <p>If we change how MaxiClipper handles information, we will update this page and the date at the top before the change takes effect.</p>
+
+  <h2>9. Contact</h2>
+  <p>Questions about privacy: <a href="mailto:maxiclippersupp@gmail.com">maxiclippersupp@gmail.com</a></p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 MaxiClipper</span>
+    <div class="links"><a href="./">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div>
+  </div>
+</footer>
+</body>
+</html>
