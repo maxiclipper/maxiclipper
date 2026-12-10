@@ -31,7 +31,7 @@
       <p class="lead">MaxiClipper watches a whole Twitch stream or a recording for you, finds the moments worth sharing and turns
         them into vertical 9:16 clips with subtitles. You review, fine-tune and send them to TikTok in a few clicks.</p>
       <div class="cta">
-        <a class="btn primary" href="#download">Get early access</a>
+        <a class="btn primary" href="#download">Download for Windows</a>
         <a class="btn" href="#how">See how it works</a>
       </div>
       <p class="note">Everything is processed on your own PC. Your videos are not uploaded anywhere unless you send a clip to TikTok.</p>
@@ -105,9 +105,14 @@
 <section id="download" class="alt">
   <div class="wrap two">
     <div>
-      <h2>Get early access</h2>
-      <p class="sub">MaxiClipper is in early access for Windows. Write to us and we'll send you the installer.</p>
-      <a class="btn primary" href="mailto:maxiclippersupp@gmail.com?subject=MaxiClipper%20early%20access">Request the installer</a>
+      <h2>Download MaxiClipper</h2>
+      <p class="sub">MaxiClipper is in early access for Windows. Install it, then send us the device code the app
+        shows: we'll reply with your access key.</p>
+      <p class="dl-row">
+        <a class="btn primary" id="dlBtn" href="https://github.com/maxiclipper/maxiclipper/releases/latest">Download for Windows</a>
+        <a class="btn" href="mailto:maxiclippersupp@gmail.com?subject=MaxiClipper%20access%20key">Get an access key</a>
+      </p>
+      <p class="sub small" id="dlInfo">Installer for Windows 10/11, 64-bit. The app updates itself with one click.</p>
     </div>
     <div class="card">
       <h3>System requirements</h3>
@@ -147,5 +152,15 @@
     </div>
   </div>
 </footer>
+<script>
+// the download button always points at the newest installer (the same version.json the app checks)
+fetch('version.json', { cache: 'no-store' }).then(r => r.json()).then(v => {
+  if (!v.url) return;
+  document.getElementById('dlBtn').href = v.url;
+  document.getElementById('dlBtn').textContent = 'Download MaxiClipper ' + v.version;
+  document.getElementById('dlInfo').textContent =
+    'Version ' + v.version + ' · Windows 10/11, 64-bit · about 225 MB. The app updates itself with one click.';
+}).catch(() => {});
+</script>
 </body>
 </html>

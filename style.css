@@ -85,3 +85,6 @@ footer a { color: var(--text); }
   .grid, .steps { grid-template-columns: 1fr; }
   .top nav { display: none; }
 }
+
+.dl-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 8px; }
+.sub.small { font-size: 14px; }
