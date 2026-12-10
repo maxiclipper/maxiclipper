@@ -1,5 +1,6 @@
 {
- "version": "0.9.0",
- "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.9.0/MaxiClipper-Setup-0.9.0.exe",
- "notes": "Перша бета-версія"
+ "version": "0.9.1",
+ "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.9.1/MaxiClipper-Setup-0.9.1.exe",
+ "notes": "Кліпи зі стріму, який ще йде (вибір проміжку часу); оновлення однією кнопкою; без командних вікон під час обробки",
+ "sha256": "ca70897870da7e01a8fd610eed970cd2db6d3d770179a4d2e6958fbde56bbd37"
 }
