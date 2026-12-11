@@ -1,6 +1,6 @@
 {
- "version": "0.9.5",
- "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.9.5/MaxiClipper-Setup-0.9.5.exe",
- "notes": "Підтримка Kick: записи стрімів, чат і позначки стримера. Посилання на канал Twitch або Kick бере поточний ефір.",
- "sha256": "a0d2c5622eba83df90cd1b601d5d266444e6b6f05109042870ef4f874c07efcb"
+ "version": "0.9.6",
+ "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.9.6/MaxiClipper-Setup-0.9.6.exe",
+ "notes": "Виправлено перегляд і рендер на ПК, де не працює кодер NVIDIA (ноутбуки, старі драйвери): тепер програма сама переходить на кодування процесором.",
+ "sha256": "2a456904c2e770a42620de6663ad68d498f0b11f0d4410f1ed5057424e4ca13a"
 }
