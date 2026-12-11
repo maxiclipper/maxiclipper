@@ -1,6 +1,6 @@
 {
- "version": "0.9.3",
- "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.9.3/MaxiClipper-Setup-0.9.3.exe",
- "notes": "Реклама: прозорість і пришвидшення ролика; вхід у TikTok через сервер MaxiClipper",
- "sha256": "c80bbc738c7323a0ad88a31d60cbd7815ad09547ce629496825eb1b9c2c6c3bd"
+ "version": "0.9.4",
+ "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.9.4/MaxiClipper-Setup-0.9.4.exe",
+ "notes": "Виправлено затримку звуку в кліпах зі стрімів з вибраним відрізком часу",
+ "sha256": "87a0db48dcc9dcec1a45ea6dc6e62d8f28061fd66376155f1668bdd728ed0466"
 }
