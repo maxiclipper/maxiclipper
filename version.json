@@ -1,6 +1,6 @@
 {
- "version": "0.9.2",
- "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.9.2/MaxiClipper-Setup-0.9.2.exe",
- "notes": "Легкий режим працює з першої підготовки стріму; точніші підказки під час рендеру",
- "sha256": "8144d8ec4d83b2420957f98d03c0a69cab595cc37ef60c4efb2893c35a37a32e"
+ "version": "0.9.3",
+ "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.9.3/MaxiClipper-Setup-0.9.3.exe",
+ "notes": "Реклама: прозорість і пришвидшення ролика; вхід у TikTok через сервер MaxiClipper",
+ "sha256": "c80bbc738c7323a0ad88a31d60cbd7815ad09547ce629496825eb1b9c2c6c3bd"
 }
