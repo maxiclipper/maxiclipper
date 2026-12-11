@@ -1,6 +1,6 @@
 {
- "version": "0.9.6",
- "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.9.6/MaxiClipper-Setup-0.9.6.exe",
- "notes": "Виправлено перегляд і рендер на ПК, де не працює кодер NVIDIA (ноутбуки, старі драйвери): тепер програма сама переходить на кодування процесором.",
- "sha256": "2a456904c2e770a42620de6663ad68d498f0b11f0d4410f1ed5057424e4ca13a"
+ "version": "0.9.7",
+ "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.9.7/MaxiClipper-Setup-0.9.7.exe",
+ "notes": "До 3 акаунтів TikTok з вибором, куди надсилати чернетки. Виправлено макет на ноутбуках (гра під камерою, автозбереження макета), «Відрендерити змінені» бере лише змінені кліпи, кнопка «Відрендерити цей кліп» вище.",
+ "sha256": "78858cb43ffb28c6206b02837a6425adb11991b151092498767b3515fe09fcf8"
 }
