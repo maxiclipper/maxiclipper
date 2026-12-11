@@ -1,6 +1,6 @@
 {
- "version": "0.9.4",
- "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.9.4/MaxiClipper-Setup-0.9.4.exe",
- "notes": "Виправлено затримку звуку в кліпах зі стрімів з вибраним відрізком часу",
- "sha256": "87a0db48dcc9dcec1a45ea6dc6e62d8f28061fd66376155f1668bdd728ed0466"
+ "version": "0.9.5",
+ "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.9.5/MaxiClipper-Setup-0.9.5.exe",
+ "notes": "Підтримка Kick: записи стрімів, чат і позначки стримера. Посилання на канал Twitch або Kick бере поточний ефір.",
+ "sha256": "a0d2c5622eba83df90cd1b601d5d266444e6b6f05109042870ef4f874c07efcb"
 }
