@@ -1,6 +1,6 @@
 {
- "version": "0.9.7",
- "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.9.7/MaxiClipper-Setup-0.9.7.exe",
- "notes": "До 3 акаунтів TikTok з вибором, куди надсилати чернетки. Виправлено макет на ноутбуках (гра під камерою, автозбереження макета), «Відрендерити змінені» бере лише змінені кліпи, кнопка «Відрендерити цей кліп» вище.",
- "sha256": "78858cb43ffb28c6206b02837a6425adb11991b151092498767b3515fe09fcf8"
+ "version": "0.9.8",
+ "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.9.8/MaxiClipper-Setup-0.9.8.exe",
+ "notes": "Виправлено помилку TikTok «The chunk size is invalid» для кліпів 10–20 МБ. На ноутбуках повідомлення про відправку в TikTok вміщується в екран. Кнопка «Відрендерити цей кліп» біля правого краю.",
+ "sha256": "892d6985bc2dd490ffcbb67b05af22f7f3b7aa9575459d3a87dff99af779943a"
 }
