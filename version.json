@@ -1,6 +1,6 @@
 {
- "version": "0.9.9",
- "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.9.9/MaxiClipper-Setup-0.9.9.exe",
- "notes": "Перегляд у редакторі тепер точно збігається з рендером (раніше міг відставати до 12 с). Після переходу на «Макет» і назад лишається вибраним той самий кліп.",
- "sha256": "0250f33e916ec1ab49f25895f6dcfdd08153dc6ea233d6a07d2ad513cc86be62"
+ "version": "0.10.0",
+ "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.10.0/MaxiClipper-Setup-0.10.0.exe",
+ "notes": "Рамку реклами можна розтягувати за межі кадру (краї ролика обрізаються). До акаунтів TikTok можна додати свої мітки, вони видно біля кнопки відправки.",
+ "sha256": "0dae5362505813cb56512664113610be09d4cd13c0a9ad15408b38ffb2c24f20"
 }
