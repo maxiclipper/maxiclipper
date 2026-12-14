@@ -1,6 +1,6 @@
 {
- "version": "0.10.0",
- "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.10.0/MaxiClipper-Setup-0.10.0.exe",
- "notes": "Рамку реклами можна розтягувати за межі кадру (краї ролика обрізаються). До акаунтів TikTok можна додати свої мітки, вони видно біля кнопки відправки.",
- "sha256": "0dae5362505813cb56512664113610be09d4cd13c0a9ad15408b38ffb2c24f20"
+ "version": "0.10.1",
+ "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.10.1/MaxiClipper-Setup-0.10.1.exe",
+ "notes": "Кнопки «Папка з кліпами» і «Очистити все» на екрані стрімів: очищення звільняє місце, готові кліпи лишаються. Очищені стріми відкриваються одразу. Знову працює перегляд Kick-стрімів.",
+ "sha256": "79cd18d0e102704db2c4331f4707c08cf10db9121b6c6bfe590edbe2dd2b741c"
 }
