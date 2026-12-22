@@ -1,6 +1,6 @@
 {
- "version": "0.10.1",
- "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.10.1/MaxiClipper-Setup-0.10.1.exe",
- "notes": "Кнопки «Папка з кліпами» і «Очистити все» на екрані стрімів: очищення звільняє місце, готові кліпи лишаються. Очищені стріми відкриваються одразу. Знову працює перегляд Kick-стрімів.",
- "sha256": "79cd18d0e102704db2c4331f4707c08cf10db9121b6c6bfe590edbe2dd2b741c"
+  "version": "0.10.2",
+  "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.10.2/MaxiClipper-Setup-0.10.2.exe",
+  "notes": "Безкоштовний режим (3 стріми по 3 кліпи з вотермаркою), банер соцмереж поверх кліпу, російська мова інтерфейсу (мова як у Windows), TikTok на схваленому ключі — увійдіть у TikTok ще раз.",
+  "sha256": "bd6b7ea718be23a899c3baa024bbcd157475180da91a6123ba29c67a47dd3a26"
 }
