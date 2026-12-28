@@ -1,6 +1,6 @@
 {
-  "version": "0.10.3",
-  "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.10.3/MaxiClipper-Setup-0.10.3.exe",
-  "notes": "Виправлено помилку «Перегляд недоступний: WinError 32», яка іноді з'являлася під час швидкого перемикання кліпів.",
-  "sha256": "6c161ad614295af04a9a2150090ee7b2440db0e9b4843ec516be6dc1c2bfdfe7"
+  "version": "0.10.4",
+  "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.10.4/MaxiClipper-Setup-0.10.4.exe",
+  "notes": "Кліпи за Twitch-моментами: межі тепер точно від початку до кінця найпопулярнішого кліпу глядачів. Виправлено помилку, через яку такі кліпи починалися запізно. Для вже доданих стрімів натисніть «Автопідбір».",
+  "sha256": "0960129727ae14ac44acc7f9f760a2eb92f8180f6ca6b9383ad8a571f0ee2b50"
 }
