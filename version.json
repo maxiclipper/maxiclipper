@@ -1,6 +1,6 @@
 {
-  "version": "0.10.4",
-  "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.10.4/MaxiClipper-Setup-0.10.4.exe",
-  "notes": "Кліпи за Twitch-моментами: межі тепер точно від початку до кінця найпопулярнішого кліпу глядачів. Виправлено помилку, через яку такі кліпи починалися запізно. Для вже доданих стрімів натисніть «Автопідбір».",
-  "sha256": "0960129727ae14ac44acc7f9f760a2eb92f8180f6ca6b9383ad8a571f0ee2b50"
+  "version": "0.10.5",
+  "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.10.5/MaxiClipper-Setup-0.10.5.exe",
+  "notes": "Telegram-бот MaxiClipper: кнопка вгорі головного екрана і на екрані підписки. Через бота можна надіслати код пристрою, купити чи продовжити підписку або написати в підтримку.",
+  "sha256": "32c976db816ee51dc47f96adfb6c1d8dd291e24a5b33b52b7c01c9af15a26b2d"
 }
