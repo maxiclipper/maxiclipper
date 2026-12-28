@@ -1,6 +1,6 @@
 {
-  "version": "0.10.2",
-  "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.10.2/MaxiClipper-Setup-0.10.2.exe",
-  "notes": "Безкоштовний режим (3 стріми по 3 кліпи з вотермаркою), банер соцмереж поверх кліпу, російська мова інтерфейсу (мова як у Windows), TikTok на схваленому ключі — увійдіть у TikTok ще раз.",
-  "sha256": "bd6b7ea718be23a899c3baa024bbcd157475180da91a6123ba29c67a47dd3a26"
+  "version": "0.10.3",
+  "url": "https://github.com/maxiclipper/maxiclipper/releases/download/v0.10.3/MaxiClipper-Setup-0.10.3.exe",
+  "notes": "Виправлено помилку «Перегляд недоступний: WinError 32», яка іноді з'являлася під час швидкого перемикання кліпів.",
+  "sha256": "6c161ad614295af04a9a2150090ee7b2440db0e9b4843ec516be6dc1c2bfdfe7"
 }
